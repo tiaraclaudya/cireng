@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Inquiries - Tiara Angel</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Tiara's Home</h1>
+            </div>
+            <ul class="nav-menu">
+            <li><a href="/">Home Page</a></li>
+            <li><a href="/business" class="active">Business Inquiries</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="business-container">
+            <h2>Business Inquiries 💼</h2>
+            <p class="subtitle">Tertarik Bekerja Sama? Hubungi saya!</p>
+            
+            <div class="services">
+                <h3>🛠️ Services yang Saya Tawarkan</h3>
+                
+                <div class="service-card">
+                    <h4>Website Development</h4>
+                    <p>Pembuatan website dari nol sesuai kebutuhan bisnis Anda</p>
+                    <ul>
+                        <li>Company Profile Website</li>
+                        <li>E-commerce Store</li>
+                        <li>Blog/Portfolio Website</li>
+                        <li>Landing Page</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <h4>UI/UX Design</h4>
+                    <p>Desain interface yang menarik dan user experience yang baik</p>
+                    <ul>
+                        <li>Website Design</li>
+                        <li>Mobile App Design</li>
+                        <li>Redesign Website</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <h4>Website Maintenance</h4>
+                    <p>Perawatan dan update website secara berkala</p>
+                    <ul>
+                        <li>Bug Fixing</li>
+                        <li>Security Updates</li>
+                        <li>Content Updates</li>
+                        <li>Performance Optimization</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3>📩 Hubungi Saya</h3>
+                <form id="inquiryForm">
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="company">Perusahaan (Opsional)</label>
+                        <input type="text" id="company">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service">Jenis Layanan</label>
+                        <select id="service" required>
+                            <option value="">Pilih Layanan</option>
+                            <option value="web-dev">Website Development</option>
+                            <option value="design">UI/UX Design</option>
+                            <option value="maintenance">Website Maintenance</option>
+                            <option value="other">Lainnya</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" rows="7" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Kirim Pesan</button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <h3>📞 Kontak Langsung</h3>
+                <div class="contact-methods">
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <p>business@tiaraangel.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>WhatsApp</h4>
+                        <p>+62 882-8697-4818</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Jam Kerja</h4>
+                        <p>Senin - Jumat: 09:00 - 17:30 WIB</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Tiara Angel All rights reserved @</p>
+    </footer>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>

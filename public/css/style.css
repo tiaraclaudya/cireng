@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+header {
+    background: #fe9bbb;
+    color: white;
+    padding: 1rem 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    max-width: 1200px;
+    margin: 215px auto;
+    text-align: right;
+}
+
+#hero {
+    text-align: center;
+    padding: 4rem 0;
+}
+
+button {
+    background: #fe9bbb;
+    color: rgb(13, 13, 13);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 1rem 0;
+    transition: background-color 0.3s ease; 
+}
+
+button:hover {
+    background: #f2ddeb; 
+}
+
+footer {
+    display: grid;
+    background: #fe9bbb;
+    color: white;
+    text-align: center;
+    padding: 1rem 0; 
+    min-height: 10vh;
+    gap: 0,7rem;
+    
+
+}
+.container-content {
+    background-color: palevioletred; 
+}
+
+.img-content {
+    width: 30%;
+    height: 30%
+}
+
+.business-container h2,
+.business-container .subtitle,
+.services h3,
+.service-card,
+.service-card,
+.contact-form,
+.contact-info {
+    text-align: center;
+}
+.profile-header,
+.profile-details,
+.detail-section {
+    text-align: center;
+}
+
+.profile-header h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+strong, b, .bold-text {
+    font-family: 'Arial', sans-serif !important;
+    /* atau */
+    font-family: 'Georgia', serif !important;
+    /* atau */
+    font-family: 'Courier New', monospace !important;
+} 
+
